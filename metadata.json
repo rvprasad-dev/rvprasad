@@ -1,0 +1,8 @@
+{
+  "name": "Liquid Glass Capsule",
+  "description": "Floating iOS 26 Liquid Glass capsule navigation and lead-generation component.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
